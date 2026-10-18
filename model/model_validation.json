@@ -1,0 +1,62 @@
+{
+  "company": "삼성전자",
+  "version": "2026-10-18",
+  "scenario_checks": [
+    {
+      "case": "Bear",
+      "metric": "dcf_price",
+      "excel": 203073.445801237,
+      "python": 203073.445801237
+    },
+    {
+      "case": "Bear",
+      "metric": "per_price",
+      "excel": 172000.197847541,
+      "python": 172000.197847541
+    },
+    {
+      "case": "Bear",
+      "metric": "rim_price",
+      "excel": 123802.52073975667,
+      "python": 123802.52073975667
+    },
+    {
+      "case": "Base",
+      "metric": "dcf_price",
+      "excel": 362801.39139461983,
+      "python": 362801.3913946198
+    },
+    {
+      "case": "Base",
+      "metric": "per_price",
+      "excel": 290667.7237448273,
+      "python": 290667.7237448273
+    },
+    {
+      "case": "Base",
+      "metric": "rim_price",
+      "excel": 222299.10791406807,
+      "python": 222299.10791406807
+    },
+    {
+      "case": "Bull",
+      "metric": "dcf_price",
+      "excel": 532329.8158079176,
+      "python": 532329.8158079176
+    },
+    {
+      "case": "Bull",
+      "metric": "per_price",
+      "excel": 442040.5775249168,
+      "python": 442040.5775249168
+    },
+    {
+      "case": "Bull",
+      "metric": "rim_price",
+      "excel": 333664.4672614609,
+      "python": 333664.4672614609
+    }
+  ],
+  "formula_errors": 0,
+  "rim_ddm_error": 2.3283064365386963e-10
+}

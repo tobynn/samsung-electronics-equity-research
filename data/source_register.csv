@@ -1,0 +1,11 @@
+﻿source_id,title,publisher,url,accessed,use
+S01,2026 반기 검토 연결재무제표,삼성전자,https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_con_quarter02_all.pdf,2026-10-18,"본문 p3~6, p12, 주석 27; 단위 백만원"
+S02,2026 2분기 실적,삼성전자,https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results,2026-10-18,사업별 손익·제품 전망
+S03,2026 3분기 가이던스,삼성전자,https://news.samsung.com/global/samsung-electronics-announces-earnings-guidance-for-third-quarter-2026,2026-10-18,2026-10-08; 매출·OP 잠정
+S04,주식수,삼성전자,https://www.samsung.com/global/ir/stock-information/listing-Info/,2026-10-18,"보통 5,846,278,608; 우선 802,371,203; 자기주식 차감"
+S05,2026 주주환원 예상,삼성전자,https://news.samsung.com/global/samsung-electronics-to-implement-largest-ever-shareholder-return-in-2026-estimated-at-krw-90-to-110-trillion,2026-10-18,계획과 실제 집행 구분
+S06,연간 재무제표,삼성전자,https://www.samsung.com/global/ir/financial-information/audited-financial-statements/,2026-10-18,2024·2025 연간 결과
+S07,메모리 비교기업 실적,Micron,https://investors.micron.com/financials/quarterly-results/default.aspx,2026-10-18,회계연도·GAAP 정렬 필요
+M01,PER의 성장·ROE·배당·위험 관계,"NYU Stern, Aswath Damodaran",https://pages.stern.nyu.edu/~adamodar/New_Home_Page/invfables/peratio.htm,2026-10-18,방법론; 시장 관측 배수의 출처가 아님
+M02,성숙기 재투자와 잔존가치,"NYU Stern, Aswath Damodaran",https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalueexreturns.htm,2026-10-18,방법론; 개별기업 가정은 분석자 판단
+PX01,2026-10-16 일별시세 참고 종가,NAVER Finance,https://api.finance.naver.com/siseJson.naver?symbol=005930&requestType=1&startTime=20261016&endTime=20261016&timeframe=day,2026-10-18,"단일 공급사 기준; Yahoo와 일부 불일치, KRX 공식종가 미대사"
