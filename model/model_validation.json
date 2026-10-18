@@ -1,6 +1,7 @@
 {
   "company": "삼성전자",
   "version": "2026-10-18",
+  "model_version": "2026-10-18/research-v3",
   "scenario_checks": [
     {
       "case": "Bear",
@@ -57,6 +58,452 @@
       "python": 333664.4672614609
     }
   ],
+  "boundary_checks": [
+    {
+      "input": "margin_drop",
+      "test": "zero stress equals selected DCF",
+      "difference": 0
+    },
+    {
+      "input": "extra_capex",
+      "test": "zero stress equals selected DCF",
+      "difference": 0
+    }
+  ],
   "formula_errors": 0,
+  "diagnostic_checks": [
+    {
+      "case": "Bear",
+      "metric": "terminal_reinvestment_2031",
+      "excel": 0.17380935405097178,
+      "python": 0.17380935405097178
+    },
+    {
+      "case": "Bear",
+      "metric": "terminal_reinvestment_2032",
+      "excel": 0.19999999999999998,
+      "python": 0.19999999999999998
+    },
+    {
+      "case": "Bear",
+      "metric": "fcff_step_2032",
+      "excel": -0.012334496885186175,
+      "python": -0.012334496885186175
+    },
+    {
+      "case": "Bear",
+      "metric": "roe_2031",
+      "excel": 0.11629988264573567,
+      "python": 0.11629988264573567
+    },
+    {
+      "case": "Bear",
+      "metric": "roe_2032",
+      "excel": 0.1,
+      "python": 0.1
+    },
+    {
+      "case": "Bear",
+      "metric": "cash_proxy_2031",
+      "excel": 559478.839820064,
+      "python": 559478.839820064
+    },
+    {
+      "case": "Bear",
+      "metric": "cash_book_share",
+      "excel": 0.48424586035760786,
+      "python": 0.48424586035760786
+    },
+    {
+      "case": "Bear",
+      "metric": "cash_split_terminal_roe",
+      "excel": 0.06368156047317941,
+      "python": 0.06368156047317941
+    },
+    {
+      "case": "Bear",
+      "metric": "rim_no_terminal_ri_price",
+      "excel": 135404.23655499416,
+      "python": 135404.23655499416
+    },
+    {
+      "case": "Bear",
+      "metric": "rim_cash_split_price",
+      "excel": 81666.89931545049,
+      "python": 81666.89931545049
+    },
+    {
+      "case": "Bear",
+      "metric": "dcf_no_excess_roic_price",
+      "excel": 204266.62087253513,
+      "python": 204266.62087253513
+    },
+    {
+      "case": "Bear",
+      "metric": "dcf_excess_roic_value",
+      "excel": -1193.1750712981448,
+      "python": -1193.1750712981539
+    },
+    {
+      "case": "Bear",
+      "metric": "required_terminal_fcff",
+      "excel": 104967.96010921351,
+      "python": 104967.96010921351
+    },
+    {
+      "case": "Bear",
+      "metric": "required_terminal_margin",
+      "excel": 0.273348127873907,
+      "python": 0.273348127873907
+    },
+    {
+      "case": "Bear",
+      "metric": "required_per_normal_margin",
+      "excel": 0.3055552105502789,
+      "python": 0.3055552105502789
+    },
+    {
+      "case": "Bear",
+      "metric": "dcf_margin_stress_price",
+      "excel": 189371.2696854482,
+      "python": 189371.2696854482
+    },
+    {
+      "case": "Bear",
+      "metric": "dcf_capex_stress_price",
+      "excel": 191130.79183494113,
+      "python": 191130.79183494113
+    },
+    {
+      "case": "Bear",
+      "metric": "explicit_value_per_share",
+      "excel": 66841.82805531494,
+      "python": 66841.82805531494
+    },
+    {
+      "case": "Bear",
+      "metric": "terminal_value_per_share",
+      "excel": 100226.7059890441,
+      "python": 100226.7059890441
+    },
+    {
+      "case": "Bear",
+      "metric": "netcash_per_share",
+      "excel": 32181.9924313844,
+      "python": 32181.9924313844
+    },
+    {
+      "case": "Bear",
+      "metric": "nonop_less_nci_per_share",
+      "excel": 3822.9193254934967,
+      "python": 3822.9193254934967
+    },
+    {
+      "case": "Bear",
+      "metric": "per_terminal_share",
+      "excel": 0.6459387229697012,
+      "python": 0.6459387229697012
+    },
+    {
+      "case": "Bear",
+      "metric": "hypothetical_buyback_shares_mn",
+      "excel": 92.16589861751152,
+      "python": 92.16589861751152
+    },
+    {
+      "case": "Bear",
+      "metric": "post_buyback_dcf_price",
+      "excel": 202875.19516241137,
+      "python": 202875.19516241137
+    },
+    {
+      "case": "Base",
+      "metric": "terminal_reinvestment_2031",
+      "excel": 0.12508836538400156,
+      "python": 0.12508836538400156
+    },
+    {
+      "case": "Base",
+      "metric": "terminal_reinvestment_2032",
+      "excel": 0.20833333333333334,
+      "python": 0.20833333333333334
+    },
+    {
+      "case": "Base",
+      "metric": "fcff_step_2032",
+      "excel": -0.07252538287539756,
+      "python": -0.07252538287539756
+    },
+    {
+      "case": "Base",
+      "metric": "roe_2031",
+      "excel": 0.15499366602559747,
+      "python": 0.15499366602559747
+    },
+    {
+      "case": "Base",
+      "metric": "roe_2032",
+      "excel": 0.12,
+      "python": 0.12
+    },
+    {
+      "case": "Base",
+      "metric": "cash_proxy_2031",
+      "excel": 836536.353064777,
+      "python": 836536.3530647771
+    },
+    {
+      "case": "Base",
+      "metric": "cash_book_share",
+      "excel": 0.5760920605970243,
+      "python": 0.5760920605970244
+    },
+    {
+      "case": "Base",
+      "metric": "cash_split_terminal_roe",
+      "excel": 0.06527125424328269,
+      "python": 0.06527125424328267
+    },
+    {
+      "case": "Base",
+      "metric": "rim_no_terminal_ri_price",
+      "excel": 185684.01733425952,
+      "python": 185684.01733425952
+    },
+    {
+      "case": "Base",
+      "metric": "rim_cash_split_price",
+      "excel": 122104.2087539922,
+      "python": 122104.20875399219
+    },
+    {
+      "case": "Base",
+      "metric": "dcf_no_excess_roic_price",
+      "excel": 348274.2926333055,
+      "python": 348274.2926333054
+    },
+    {
+      "case": "Base",
+      "metric": "dcf_excess_roic_value",
+      "excel": 14527.098761314352,
+      "python": 14527.098761314377
+    },
+    {
+      "case": "Base",
+      "metric": "required_terminal_fcff",
+      "excel": 46289.504281878326,
+      "python": 46289.50428187833
+    },
+    {
+      "case": "Base",
+      "metric": "required_terminal_margin",
+      "excel": 0.09148522155482701,
+      "python": 0.09148522155482702
+    },
+    {
+      "case": "Base",
+      "metric": "required_per_normal_margin",
+      "excel": 0.22121187533944392,
+      "python": 0.22121187533944392
+    },
+    {
+      "case": "Base",
+      "metric": "dcf_margin_stress_price",
+      "excel": 341944.49326476874,
+      "python": 341944.4932647687
+    },
+    {
+      "case": "Base",
+      "metric": "dcf_capex_stress_price",
+      "excel": 350266.1421981606,
+      "python": 350266.1421981605
+    },
+    {
+      "case": "Base",
+      "metric": "explicit_value_per_share",
+      "excel": 112309.92149675146,
+      "python": 112309.92149675143
+    },
+    {
+      "case": "Base",
+      "metric": "terminal_value_per_share",
+      "excel": 209771.30611337986,
+      "python": 209771.30611337986
+    },
+    {
+      "case": "Base",
+      "metric": "netcash_per_share",
+      "excel": 36897.244458995076,
+      "python": 36897.244458995076
+    },
+    {
+      "case": "Base",
+      "metric": "nonop_less_nci_per_share",
+      "excel": 3822.9193254934967,
+      "python": 3822.9193254934967
+    },
+    {
+      "case": "Base",
+      "metric": "per_terminal_share",
+      "excel": 0.7410431354890089,
+      "python": 0.7410431354890089
+    },
+    {
+      "case": "Base",
+      "metric": "hypothetical_buyback_shares_mn",
+      "excel": 92.16589861751152,
+      "python": 92.16589861751152
+    },
+    {
+      "case": "Base",
+      "metric": "post_buyback_dcf_price",
+      "excel": 364876.9384806476,
+      "python": 364876.93848064746
+    },
+    {
+      "case": "Bull",
+      "metric": "terminal_reinvestment_2031",
+      "excel": 0.09959775710745751,
+      "python": 0.09959775710745751
+    },
+    {
+      "case": "Bull",
+      "metric": "terminal_reinvestment_2032",
+      "excel": 0.16666666666666669,
+      "python": 0.16666666666666669
+    },
+    {
+      "case": "Bull",
+      "metric": "fcff_step_2032",
+      "excel": -0.05134991232068031,
+      "python": -0.05134991232068031
+    },
+    {
+      "case": "Bull",
+      "metric": "roe_2031",
+      "excel": 0.18716335557888536,
+      "python": 0.18716335557888536
+    },
+    {
+      "case": "Bull",
+      "metric": "roe_2032",
+      "excel": 0.14,
+      "python": 0.14
+    },
+    {
+      "case": "Bull",
+      "metric": "cash_proxy_2031",
+      "excel": 1024337.7169255142,
+      "python": 1024337.7169255144
+    },
+    {
+      "case": "Bull",
+      "metric": "cash_book_share",
+      "excel": 0.6019670140046547,
+      "python": 0.6019670140046548
+    },
+    {
+      "case": "Bull",
+      "metric": "cash_split_terminal_roe",
+      "excel": 0.07077379338946473,
+      "python": 0.0707737933894647
+    },
+    {
+      "case": "Bull",
+      "metric": "rim_no_terminal_ri_price",
+      "excel": 227842.40378205694,
+      "python": 227842.403782057
+    },
+    {
+      "case": "Bull",
+      "metric": "rim_cash_split_price",
+      "excel": 170872.02214194095,
+      "python": 170872.02214194092
+    },
+    {
+      "case": "Bull",
+      "metric": "dcf_no_excess_roic_price",
+      "excel": 486654.4217246927,
+      "python": 486654.4217246927
+    },
+    {
+      "case": "Bull",
+      "metric": "dcf_excess_roic_value",
+      "excel": 45675.394083224935,
+      "python": 45675.394083224935
+    },
+    {
+      "case": "Bull",
+      "metric": "required_terminal_fcff",
+      "excel": 17886.342832721613,
+      "python": 17886.342832721602
+    },
+    {
+      "case": "Bull",
+      "metric": "required_terminal_margin",
+      "excel": 0.028621771906310947,
+      "python": 0.02862177190631093
+    },
+    {
+      "case": "Bull",
+      "metric": "required_per_normal_margin",
+      "excel": 0.17131039294909525,
+      "python": 0.17131039294909525
+    },
+    {
+      "case": "Bull",
+      "metric": "dcf_margin_stress_price",
+      "excel": 505407.672820023,
+      "python": 505407.672820023
+    },
+    {
+      "case": "Bull",
+      "metric": "dcf_capex_stress_price",
+      "excel": 518068.57952634175,
+      "python": 518068.57952634175
+    },
+    {
+      "case": "Bull",
+      "metric": "explicit_value_per_share",
+      "excel": 147086.39902602363,
+      "python": 147086.39902602366
+    },
+    {
+      "case": "Bull",
+      "metric": "terminal_value_per_share",
+      "excel": 342565.4556241871,
+      "python": 342565.4556241871
+    },
+    {
+      "case": "Bull",
+      "metric": "netcash_per_share",
+      "excel": 38855.04183221353,
+      "python": 38855.04183221353
+    },
+    {
+      "case": "Bull",
+      "metric": "nonop_less_nci_per_share",
+      "excel": 3822.9193254934967,
+      "python": 3822.9193254934967
+    },
+    {
+      "case": "Bull",
+      "metric": "per_terminal_share",
+      "excel": 0.7958983259292916,
+      "python": 0.7958983259292916
+    },
+    {
+      "case": "Bull",
+      "metric": "hypothetical_buyback_shares_mn",
+      "excel": 92.16589861751152,
+      "python": 92.16589861751152
+    },
+    {
+      "case": "Bull",
+      "metric": "post_buyback_dcf_price",
+      "excel": 536818.6747555417,
+      "python": 536818.6747555417
+    }
+  ],
   "rim_ddm_error": 2.3283064365386963e-10
 }
