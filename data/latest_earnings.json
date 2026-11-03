@@ -1,0 +1,56 @@
+{
+  "name": "삼성전자",
+  "file": "06_samsung-electronics.md",
+  "release": "2026-10-29",
+  "dart": "https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML",
+  "news": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+  "presentation": "https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_conference_eng.pdf",
+  "q3": {
+    "revenue": 195253.2,
+    "ebit": 107440.5,
+    "group_ni": 75136.1,
+    "parent_ni": 75208.1
+  },
+  "ytd": {
+    "revenue": 500626.1,
+    "ebit": 254165.7,
+    "group_ni": 193985.9,
+    "parent_ni": 193578.8
+  },
+  "balance": {
+    "cash_including_short_term": 214822.9,
+    "interest_bearing_debt": 17191.2,
+    "company_net_cash": 197631.7,
+    "total_equity": 614111.6,
+    "parent_equity": null,
+    "nci": null
+  },
+  "gaps": [
+    "9월 말 지배주주 자본과 비지배지분",
+    "주식 종류별 자기주식 취득·처분·소각 및 경제적 주식수",
+    "장기 금융자산의 계정별 내역과 현금 포함 범위",
+    "설비투자 계획과 현금흐름표 취득액의 대사"
+  ],
+  "thesis": "삼성전자는 메모리 이익이 전사 실적을 이끌고 있다. 다만 연결 가치에는 완제품 부문의 비용 부담과 투자, 주주환원도 함께 들어간다. 이번 갱신에서는 3분기 실적과 현금 규모를 반영하고, 기존 연간 전망이 4분기에 요구하는 실적을 다시 계산했다.",
+  "outlook": "3분기 DS 영업이익은 106.5조원으로 전사 영업이익 대부분을 차지했다. DX는 0.8조원 적자였다. 메모리 가격 상승은 부품 사업의 수익성을 높이는 동시에 완제품 사업의 비용 부담으로 이어질 수 있다. 연결 매출에는 내부거래 제거가 있으므로 사업부 매출을 그대로 합쳐 전사 전망을 만들지 않는다.\n\nHBM4와 서버용 메모리 판매 확대는 매출·제품 구성에 반영할 사안이다. 같은 근거로 성장률을 올리고 PER 프리미엄까지 추가하면 기대를 중복 반영할 수 있다. 파운드리는 수율과 가동률, 외부 고객 수주 및 투자 회수 시점을 별도로 확인한다.",
+  "cash": "3분기 영업현금흐름은 98.6조원, 유형자산 취득은 26.9조원으로 제시됐다. 두 값의 차이 71.7조원은 영업현금흐름에서 유형자산 취득만 뺀 금액이다. 세금·이자·무형자산 투자 범위를 조정한 DCF의 FCFF와는 다르다.\n\n같은 분기 자기주식 취득 12.5조원과 현금배당 지급 2.5조원도 확인됐다. 따라서 기존 모델의 하반기 자사주 매입 0 조건을 최신 자본 연결에 사용할 수 없다. 3분기 현금배당 결정액 30조원과 분기 중 실제 지급액 2.5조원은 서로 다른 항목이다.\n\n연간 주주환원 예상 90~110조원은 회사 계획이다. 발표 시점에 계획 또는 완료된 35조원과 잔여 예상 55~75조원을 구분하고, 지급·취득이 실제로 반영되는 기간에 현금과 자본을 차감해야 한다. 9월 말 현금에서 이미 집행된 3분기 매입액을 다시 빼지 않는다.",
+  "checked_at": "2026-11-02",
+  "unit": "KRW billion",
+  "status": "preliminary_earnings_update_valuation_pending",
+  "old_model_version": "2026-10-18/research-v3",
+  "old_model_q4_implied": {
+    "revenue": 199373.90000000002,
+    "ebit": 95834.29999999999
+  },
+  "constant_q3_q4_diagnostic": {
+    "revenue": 695879.3,
+    "ebit": 361606.2,
+    "is_forecast": false
+  },
+  "latest_valuation": {
+    "DCF": null,
+    "RIM": null,
+    "PER": null,
+    "reason": "capital_cash_share_bridge_not_reconciled"
+  }
+}

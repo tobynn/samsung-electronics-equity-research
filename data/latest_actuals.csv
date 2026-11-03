@@ -1,0 +1,9 @@
+﻿period,metric,value,unit,status,source
+q3,revenue,195253.2,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+q3,ebit,107440.5,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+q3,group_ni,75136.1,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+q3,parent_ni,75208.1,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+ytd,revenue,500626.1,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+ytd,ebit,254165.7,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+ytd,group_ni,193985.9,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
+ytd,parent_ni,193578.8,KRW billion,P,https://dart.fss.or.kr/report/viewer.do?rcpNo=20261029800087&dcmNo=11632013&eleId=0&offset=0&length=0&dtd=HTML
