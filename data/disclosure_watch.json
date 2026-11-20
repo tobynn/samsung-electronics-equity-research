@@ -1,5 +1,15 @@
 {
   "company": "삼성전자",
   "stock_code": "005930",
-  "filings": []
+  "filings": [
+    {
+      "receipt_number": "20261116001482",
+      "receipt_date": "20261116",
+      "report_name": "분기보고서 (2026.09)",
+      "filer": "삼성전자",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001482"
+    }
+  ],
+  "corp_code": "00126380",
+  "last_update_utc": "2026-11-20T05:43:47Z"
 }
